@@ -1,0 +1,19 @@
+# Executáveis e artefatos de compilação
+*.exe
+*.dll
+*.syso
+*.test
+*.out
+/build/
+/dist/
+
+# Configurações e logs locais
+config.json
+debug.log
+*.log
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
